@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../.."
+		},
+		{
+			"name": "1U_OBC_Firmware",
+			"path": "../.."
+		}
+	],
+	"settings": {}
+}
